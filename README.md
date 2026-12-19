@@ -15,5 +15,5 @@ Predicting house prices from features such as size, bedrooms and location.
 Python, pandas, scikit-learn, Google Colab
 
 ## Files
-- `Untitled20.ipynb`: full code and outputs
+- `house_price_prediction.ipynb`: full code and outputs
 - `cleaned_house_data.csv`: cleaned dataset
